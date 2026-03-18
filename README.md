@@ -30,3 +30,6 @@ How to handle API responses
 
 What REST API is and how to use it
 
+
+APi web:
+https://open-meteo.com/en/docs
